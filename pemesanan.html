@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan - Dzae Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">
+                <img src="images/logodzae.png" alt="Logo"  class="me-2">
+                <span class="text-gold">Dzae</span> Store
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Form Pemesanan -->
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow border-0">
+                    <div class="card-header bg-navy text-white text-center py-3">
+                        <h4 class="mb-0">Formulir Pemesanan Produk</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <form id="formPesan" novalidate>
+                            
+                            <h5 class="text-gold mb-3">Detail Pesanan</h5>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Pilih Produk</label>
+                                    <select class="form-select" id="pilihProduk" required>
+                                        <option value="">-- Pilih --</option>
+                                        <option value="jeans" data-harga="150000">Slimfit Jeans (Rp 150.000)</option>
+                                        <option value="formal" data-harga="120000">Celana Formal (Rp 120.000)</option>
+                                        <option value="cargo" data-harga="100000">Cargo Pendek (Rp 100.000)</option>
+                                        <option value="chinos" data-harga="135000">Chinos Cream (Rp 135.000)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Jumlah (Pcs)</label>
+                                    <input type="number" class="form-control" id="jumlah" min="1" value="1" required>
+                                </div>
+                            </div>
+                            
+                            <div class="alert alert-light border text-end">
+                                <strong>Total Estimasi: <span id="totalHarga" class="text-gold fs-5">Rp 0</span></strong>
+                            </div>
+
+                            <h5 class="text-gold mb-3 mt-4">Data Pengiriman</h5>
+                            <div class="mb-3">
+                                <label class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" id="namaPemesan" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Alamat Lengkap</label>
+                                <textarea class="form-control" id="alamat" rows="3" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Metode Pembayaran</label>
+                                <select class="form-select" id="pembayaran">
+                                    <option value="transfer">Transfer Bank</option>
+                                    <option value="cod">COD (Bayar di Tempat)</option>
+                                    <option value="ewallet">E-Wallet (OVO/Gopay)</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn btn-navy w-100 py-2 mt-3 fw-bold">Buat Pesanan</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black text-white py-4 text-center mt-auto">
+        <div class="container">
+            <p class="small mb-0">&copy; 2025 Dzae Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   
+</body>
+</html>
